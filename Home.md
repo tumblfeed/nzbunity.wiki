@@ -1,6 +1,6 @@
 # NZB Unity Respository Wiki
 
-Welcome to the nzbunity wiki!
+Welcome to the nzbunity wiki! Documentation for addon options is available from the [home page](https://github.com/clutterskull/nzbunity).
 
 ## Planned Features
 
