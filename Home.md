@@ -4,7 +4,6 @@ Welcome to the nzbunity wiki! Documentation for addon options is available from 
 
 ## Planned Features
 
-* General Newznab support.
 * Notifications for complete / error downloads.
 * Enable / disable intercept from the toolbar.
 * Option to not cancel NZB download on intercept.
